@@ -374,14 +374,18 @@ html.js .count {
 
 .links {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: row;
+    flex-wrap: nowrap;
     justify-content: center;
     align-items: center;
-    gap: 10px 22px;
+    gap: 22px;
+    width: 100%;
 }
 
 .links a {
+    display: inline-block;
     padding: 4px 8px;
+    white-space: nowrap;
     text-decoration: none;
 }
 
@@ -501,10 +505,6 @@ html.gate body {
     outline-offset: 3px;
     box-shadow: none;
 }
-
-/* ───────────── artwork on socials page ───────────── */
-
-.teaser { display: block; max-width: 100%; height: auto; max-height: 350px; margin: 8px auto 0; }
 
 /* ───────────── small screens ───────────── */
 
